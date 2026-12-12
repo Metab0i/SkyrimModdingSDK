@@ -33,8 +33,14 @@ python D:\Dev\AgentCreationKit-SDK\bootstrap.py --toolkit D:\Dev\AgentCreationKi
 2. Install and enable **SkyLink AI** there.
 3. Keep profile-specific INI files **off**; the SDK switches INIs itself (see `USAGE.md`).
 
-Then mount the MCP servers listed in `mcp/servers.json`; `scenarios/smoke.toml` is the acceptance checklist (its
-runner is proposed, not implemented yet).
+Then mount the MCP servers listed in `mcp/servers.json`, and check the install end to end:
+
+```powershell
+python D:\Dev\AgentCreationKit-SDK\verify.py --toolkit D:\Dev\AgentCreationKit
+```
+
+It prints OK/FAIL for bootstrap, `ack doctor`, an xEdit build and a plugin check, and removes its temporary
+plugin. `scenarios/smoke.toml` is the in-game acceptance checklist (its runner is proposed).
 
 ## Usage
 
