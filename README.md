@@ -47,7 +47,7 @@ check uses live state through SkyLink:
 python D:\Dev\SkyrimModdingSDK\verify_game.py --cell "SSECK Test Room"
 ```
 
-`scenarios/smoke.toml` is the same acceptance contract for the (proposed) scenario runner.
+`scenarios/smoke.toml` is the same acceptance contract, runnable with `python -m ack test`.
 
 ## Usage
 

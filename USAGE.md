@@ -121,7 +121,8 @@ python -m ack test scenarios\smoke.toml
 
 Steps: `xedit.build`, `plugin.check`, `ck.open`, `ck.navmesh`, `ck.compact` (needed for ESL plugins after a CK
 navmesh save), `ck.save`, `ck.close`, `game.launch`, `game.start`, `game.console`, `game.screenshot`,
-`game.quit`, and `assert` (`equals`, `approx`, `exists`) through SkyLink.
+`game.quit`, and `assert` (`equals`, `approx`, `exists`) through SkyLink. `game.launch` uses the configured
+loader (`ack.game.driver`), not Vortex: deploy with Vortex first if the profile changed.
 
 ## Troubleshooting
 
