@@ -22,9 +22,9 @@ is the thin setup/contract layer that makes a fresh agent session productive in 
 
 ```powershell
 git clone https://github.com/Metab0i/AgentCreationKit-TES5 D:\Dev\AgentCreationKit
-git clone https://github.com/Metab0i/SkyrimModdingSDK D:\Dev\AgentCreationKit-SDK
+git clone https://github.com/Metab0i/SkyrimModdingSDK D:\Dev\SkyrimModdingSDK
 
-python D:\Dev\AgentCreationKit-SDK\bootstrap.py --toolkit D:\Dev\AgentCreationKit
+python D:\Dev\SkyrimModdingSDK\bootstrap.py --toolkit D:\Dev\AgentCreationKit
 ```
 
 `bootstrap.py` finds the game and tools, writes `env.json`, and prints the exact remaining actions. In Vortex:
@@ -36,7 +36,7 @@ python D:\Dev\AgentCreationKit-SDK\bootstrap.py --toolkit D:\Dev\AgentCreationKi
 Then mount the MCP servers listed in `mcp/servers.json`, and check the install end to end:
 
 ```powershell
-python D:\Dev\AgentCreationKit-SDK\verify.py --toolkit D:\Dev\AgentCreationKit
+python D:\Dev\SkyrimModdingSDK\verify.py --toolkit D:\Dev\AgentCreationKit
 ```
 
 It prints OK/FAIL for bootstrap, `ack doctor`, an xEdit build and a plugin check, and removes its temporary
@@ -44,7 +44,7 @@ plugin. With Skyrim already loaded into the test cell (launch via Vortex, then `
 check uses live state through SkyLink:
 
 ```powershell
-python D:\Dev\AgentCreationKit-SDK\verify_game.py --cell "SSECK Test Room"
+python D:\Dev\SkyrimModdingSDK\verify_game.py --cell "SSECK Test Room"
 ```
 
 `scenarios/smoke.toml` is the same acceptance contract for the (proposed) scenario runner.
