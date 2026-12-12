@@ -1,4 +1,4 @@
-# AgentCreationKit SDK
+# Skyrim Modding SDK
 
 One reproducible environment for AI agents to build, test, and verify Skyrim Special Edition mods:
 Creation Kit automation, xEdit runs, plugin checks, Papyrus, a separate Vortex test profile, and live game
@@ -22,7 +22,7 @@ is the thin setup/contract layer that makes a fresh agent session productive in 
 
 ```powershell
 git clone https://github.com/Metab0i/AgentCreationKit-TES5 D:\Dev\AgentCreationKit
-git clone https://github.com/Metab0i/AgentCreationKit-SDK D:\Dev\AgentCreationKit-SDK
+git clone https://github.com/Metab0i/SkyrimModdingSDK D:\Dev\AgentCreationKit-SDK
 
 python D:\Dev\AgentCreationKit-SDK\bootstrap.py --toolkit D:\Dev\AgentCreationKit
 ```
