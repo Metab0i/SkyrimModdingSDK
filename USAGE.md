@@ -99,6 +99,17 @@ mcp__skylink_execute_console_command --command "qqq"   # never save during tests
 Acknowledge the `start_new_game` quirk: on a large load order it can return "Skyrim isn't responding" while the
 cell has loaded. Check `get_cell_info` before retrying.
 
+## Verify the SDK
+
+```powershell
+python bootstrap.py --toolkit D:\Dev\AgentCreationKit   # writes env.json
+python verify.py --toolkit D:\Dev\AgentCreationKit      # bootstrap, doctor, xEdit build, plugin check
+python verify_game.py --cell "SSECK Test Room"            # with Skyrim + SkyLink running
+```
+
+`verify.py` creates and removes its own plugin; `verify_game.py` starts the SkyLink MCP server itself and needs
+no harness.
+
 ## Scenarios
 
 `scenarios/*.toml` describe a test as steps with assertions (`xedit.build`, `ck.navmesh`, `game.start`,

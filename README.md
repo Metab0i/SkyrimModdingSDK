@@ -40,7 +40,13 @@ python D:\Dev\AgentCreationKit-SDK\verify.py --toolkit D:\Dev\AgentCreationKit
 ```
 
 It prints OK/FAIL for bootstrap, `ack doctor`, an xEdit build and a plugin check, and removes its temporary
-plugin. `scenarios/smoke.toml` is the in-game acceptance checklist (its runner is proposed).
+plugin. With Skyrim running, the in-game check uses live state through SkyLink:
+
+```powershell
+python D:\Dev\AgentCreationKit-SDK\verify_game.py --cell "SSECK Test Room"
+```
+
+`scenarios/smoke.toml` is the same acceptance contract for the (proposed) scenario runner.
 
 ## Usage
 
