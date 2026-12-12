@@ -1,0 +1,35 @@
+# Acceptance contract for the environment: build, navmesh, and verify in game.
+# The toolkit's scenario runner will execute these steps; until then run them via USAGE.md.
+
+[[step]]
+type = "xedit.build"
+plugin = "SSECKTestRoom.esp"
+spec = "spec/room.spec"
+save = true
+
+[[step]]
+type = "ck.navmesh"
+plugin = "SSECKTestRoom.esp"
+cell = "SSECKTestRoom"
+
+[[step]]
+type = "game.start"
+cell = "SSECKTestRoom"
+
+[[step]]
+type = "assert"
+tool = "skylink.get_cell_info"
+equals = { name = "SSECK Test Room" }
+
+[[step]]
+type = "assert"
+tool = "skylink.get_player_info"
+exists = ["posZ"]
+
+[[step]]
+type = "assert"
+tool = "skylink.call_papyrus_function"
+args = { className = "SmokeScript", functionName = "SmokeTrace" }
+
+[[step]]
+type = "game.quit"

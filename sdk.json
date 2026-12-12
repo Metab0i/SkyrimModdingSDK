@@ -1,0 +1,18 @@
+{
+  "name": "AgentCreationKit SDK",
+  "version": "0.1.0",
+  "game": "sse",
+  "game_name": "Skyrim Special Edition",
+  "vortex_profile": "Mod Dev (AI)",
+  "ini_mode": "moddev",
+  "toolkit": {
+    "repo": "https://github.com/Metab0i/AgentCreationKit-TES5",
+    "default_dir": "D:\\Dev\\AgentCreationKit",
+    "entrypoints": ["python -m ack", "python -m ack.ck.ctl", "python -m ack.ck.daemon"]
+  },
+  "mcp": "mcp/servers.json",
+  "env": "env.json",
+  "usage": "USAGE.md",
+  "skill": "skill/SKILL.md",
+  "scenarios": ["scenarios/smoke.toml"]
+}

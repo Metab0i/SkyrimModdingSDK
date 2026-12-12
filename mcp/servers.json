@@ -1,0 +1,14 @@
+{
+  "skylink": {
+    "transport": "stdio",
+    "command": "dotnet",
+    "args": ["<game_dir>/Data/SKSE/Plugins/SkyLinkAI_Launcher/SkyLinkLauncher.dll"],
+    "tools": 224,
+    "tool_prefix": "mcp__skylink_*",
+    "note": "Start with wait_for_skyrim; check_connection.stalled must be false."
+  },
+  "vortex": {
+    "transport": "http",
+    "note": "Mount the harness's existing Vortex MCP endpoint; used for profiles, deploy, launch, mod lists."
+  }
+}
