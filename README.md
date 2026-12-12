@@ -40,7 +40,8 @@ python D:\Dev\AgentCreationKit-SDK\verify.py --toolkit D:\Dev\AgentCreationKit
 ```
 
 It prints OK/FAIL for bootstrap, `ack doctor`, an xEdit build and a plugin check, and removes its temporary
-plugin. With Skyrim running, the in-game check uses live state through SkyLink:
+plugin. With Skyrim already loaded into the test cell (launch via Vortex, then `start_new_game --cell`), the in-game
+check uses live state through SkyLink:
 
 ```powershell
 python D:\Dev\AgentCreationKit-SDK\verify_game.py --cell "SSECK Test Room"

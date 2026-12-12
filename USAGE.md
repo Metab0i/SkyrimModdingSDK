@@ -104,11 +104,12 @@ cell has loaded. Check `get_cell_info` before retrying.
 ```powershell
 python bootstrap.py --toolkit D:\Dev\AgentCreationKit   # writes env.json
 python verify.py --toolkit D:\Dev\AgentCreationKit      # bootstrap, doctor, xEdit build, plugin check
-python verify_game.py --cell "SSECK Test Room"            # with Skyrim + SkyLink running
+python verify_game.py --cell "SSECK Test Room"            # game already in that cell
 ```
 
-`verify.py` creates and removes its own plugin; `verify_game.py` starts the SkyLink MCP server itself and needs
-no harness.
+`verify.py` creates and removes its own plugin. `verify_game.py` starts the SkyLink MCP server itself and needs
+no harness, but the game must already be running and loaded into the target cell (launch via Vortex, then
+`start_new_game --cell`); it does not launch or teleport.
 
 ## Scenarios
 
