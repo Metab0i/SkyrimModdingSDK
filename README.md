@@ -10,6 +10,7 @@ is the thin setup/contract layer that makes a fresh agent session productive in 
 ## Requirements
 
 - Windows 10/11, Skyrim Special Edition or AE (Steam or GOG)
+- Python 3.10+ (the toolkit's interpreter is fine)
 - Vortex with your normal play profile
 - Creation Kit, xEdit (SSEEdit), SKSE64, Address Library, Papyrus compiler (ships with the CK)
 - .NET 10 runtime
@@ -32,7 +33,8 @@ python D:\Dev\AgentCreationKit-SDK\bootstrap.py --toolkit D:\Dev\AgentCreationKi
 2. Install and enable **SkyLink AI** there.
 3. Keep profile-specific INI files **off**; the SDK switches INIs itself (see `USAGE.md`).
 
-Then mount the MCP servers listed in `mcp/servers.json` and run the smoke scenario.
+Then mount the MCP servers listed in `mcp/servers.json`; `scenarios/smoke.toml` is the acceptance checklist (its
+runner is proposed, not implemented yet).
 
 ## Usage
 

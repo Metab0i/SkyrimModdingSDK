@@ -20,7 +20,7 @@ The SDK is a contract, not a wrapper: the toolkit (`ack`) owns the actions, this
 }
 ```
 
-Agents read `env.json` instead of guessing paths. `ack doctor --json` (toolkit) reports broken pieces with fixes.
+Agents read `env.json` instead of guessing paths. `ack doctor` (toolkit) reports broken pieces with fixes.
 
 ## MCP servers
 

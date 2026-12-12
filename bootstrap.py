@@ -24,7 +24,6 @@ def win_path(value: str | Path) -> Path:
         return Path(text[1].upper() + ':' + text[2:].replace('/', '\\'))
     return Path(text)
 SKYRIM = 'Skyrim Special Edition'
-REQUIRED = ('game', 'xedit', 'ck', 'skse', 'address_library', 'dotnet10', 'skylink', 'toolkit')
 
 
 def steam_libraries() -> list[Path]:
@@ -89,8 +88,8 @@ def check(toolkit: Path, game: Path | None) -> dict:
         'xedit': find_xedit(game, toolkit) if game else None,
         'ck': game / 'CreationKit.exe' if game else None,
         'skse': game / 'skse64_loader.exe' if game else None,
-        'address_library': (next((p for p in data.glob('SKSE/Plugins/versionlib-1-7-104-0.bin')), None)
-                            or next(iter(data.glob('SKSE/Plugins/versionlib-*.bin')), None)) if data else None,
+        'address_library': (next(data.glob('SKSE/Plugins/versionlib-1-7-104-0.bin'), None)
+                            or next(data.glob('SKSE/Plugins/versionlib-*.bin'), None)) if data else None,
         'dotnet10': dotnet10(),
         'skylink': skylink_server if skylink_server and skylink_server.exists() else None,
         'python': sys.executable,
@@ -106,6 +105,9 @@ def main() -> int:
     ap.add_argument('--json', action='store_true')
     ap.add_argument('--write-env', type=Path, default=HERE / 'env.json')
     a = ap.parse_args()
+    if sys.version_info < (3, 10):
+        print(f'error: Python 3.10+ is required (this is {sys.version.split()[0]})')
+        return 1
     toolkit = a.toolkit.resolve()
     env = check(toolkit, find_game())
     if env['skylink']:
