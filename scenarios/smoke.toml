@@ -8,9 +8,21 @@ spec = "spec/room.spec"
 save = true
 
 [[step]]
-type = "ck.navmesh"
+type = "ck.open"
 plugin = "SSECKTestRoom.esp"
 cell = "SSECKTestRoom"
+
+[[step]]
+type = "ck.navmesh"
+
+[[step]]
+type = "ck.compact"
+
+[[step]]
+type = "ck.close"
+
+[[step]]
+type = "game.launch"
 
 [[step]]
 type = "game.start"

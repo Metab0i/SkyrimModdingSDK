@@ -113,9 +113,15 @@ no harness, but the game must already be running and loaded into the target cell
 
 ## Scenarios
 
-`scenarios/*.toml` describe a test as steps with assertions (`xedit.build`, `ck.navmesh`, `game.start`,
-`assert`). The runner in the toolkit is the intended replacement for ad-hoc shell sequences; until it lands,
-treat these files as the acceptance contract and run the steps through the commands above.
+`scenarios/*.toml` describe a test as steps with assertions; run them with:
+
+```powershell
+python -m ack test scenarios\smoke.toml
+```
+
+Steps: `xedit.build`, `plugin.check`, `ck.open`, `ck.navmesh`, `ck.compact` (needed for ESL plugins after a CK
+navmesh save), `ck.save`, `ck.close`, `game.launch`, `game.start`, `game.console`, `game.screenshot`,
+`game.quit`, and `assert` (`equals`, `approx`, `exists`) through SkyLink.
 
 ## Troubleshooting
 
