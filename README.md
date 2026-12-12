@@ -22,7 +22,7 @@ is the thin setup/contract layer that makes a fresh agent session productive in 
 
 ```powershell
 git clone https://github.com/Metab0i/AgentCreationKit-TES5 D:\Dev\AgentCreationKit
-git clone <this repo> D:\Dev\AgentCreationKit-SDK
+git clone https://github.com/Metab0i/AgentCreationKit-SDK D:\Dev\AgentCreationKit-SDK
 
 python D:\Dev\AgentCreationKit-SDK\bootstrap.py --toolkit D:\Dev\AgentCreationKit
 ```
